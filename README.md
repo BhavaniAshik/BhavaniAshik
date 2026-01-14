@@ -7,19 +7,19 @@
 
 - 🌱 I’m currently learning **Advance DAX and Data modeling**
 
-- 💼 Experienced in **SQL, Power BI & Financial Reporting**
+- 💼 Experienced in **SQL & Power BI**
 
-- 👨‍💻 All of my projects are available at [GitHub: https://github.com/BhavaniAshik](GitHub: https://github.com/BhavaniAshik)
+- 👨‍💻 All of my projects are available at [GitHub: https://github.com/BhavaniAshik]
 
-- 🎓 MBA in Finance [💻 CS50 Project – Harvard University](💻 CS50 Project – Harvard University)
+- 🎓 MBA in Finance [💻 CS50 Project – Harvard University]
 
 - 📊 Built dashboards for **Sales Performance & AP Aging analysis**
 
 - 📫 How to reach me **bhavanigowda011@gmail.com**
 
-- 📄 Know about my experiences [https://github.com/BhavaniAshik/Resume](https://github.com/BhavaniAshik/Resume)
+- 📄 Know about my experiences [https://github.com/BhavaniAshik/Resume]
 
-- 💬 Ask me about **Power BI, DAX, SQL & Finance Analytics**
+- 💬 Ask me about **Power BI, DAX, & SQL**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
