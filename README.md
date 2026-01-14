@@ -7,8 +7,6 @@
 
 - 🌱 I’m currently learning **Advance DAX and Data modeling**
 
-- 🌱 I’m currently learning **Advanced DAX & Data Modeling**
-
 - 💼 Experienced in **SQL, Power BI & Financial Reporting**
 
 - 👨‍💻 All of my projects are available at [GitHub: https://github.com/BhavaniAshik](GitHub: https://github.com/BhavaniAshik)
